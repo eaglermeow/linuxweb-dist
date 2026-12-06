@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OnyxDragon.party — Linux Terminal</title>
+  <meta name="description" content="A real Linux kernel running in your browser, powered by unkernel.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop stop-color='%23e74c3c'/%3E%3Cstop offset='1' stop-color='%23e67e22'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M50 8 L92 50 L50 92 L8 50Z' fill='url(%23g)'/%3E%3C/svg%3E">
+  <style>*{box-sizing:border-box;margin:0;padding:0}html,body{color:#e0e0e0;background:#0a0a0a;height:100%;font-family:system-ui,-apple-system,sans-serif;overflow:hidden}#app{flex-direction:column;height:100vh;display:flex}.header{background:#111;border-bottom:1px solid #222;flex-shrink:0;align-items:center;gap:12px;padding:8px 16px;display:flex}.header svg{width:20px;height:20px}.header .title{font-size:14px;font-weight:600}.header .title .tld{color:#e67e22}.header .status{color:#666;margin-left:auto;font-size:12px}.header .status.booting{color:#e67e22}.header .status.ready{color:#4ade80}.header .status.error{color:#ef4444}#terminal{flex:1;padding:4px}#terminal .xterm{height:100%}#splash{z-index:10;background:#0a0a0a;flex-direction:column;justify-content:center;align-items:center;gap:16px;transition:opacity .3s;display:flex;position:absolute;inset:0}#splash.hidden{opacity:0;pointer-events:none}.spinner{border:3px solid #333;border-top-color:#e67e22;border-radius:50%;width:32px;height:32px;animation:.8s linear infinite spin}@keyframes spin{to{transform:rotate(360deg)}}#splash-msg{color:#888;font-size:14px}</style>
+  <script type="module" crossorigin src="/assets/index-Di1Hjbku.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-B5LH8GIb.css">
+</head>
+<body>
+  <div id="app">
+    <div class="header">
+      <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <defs><linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#e74c3c"/><stop offset="1" stop-color="#e67e22"/></linearGradient></defs>
+        <path d="M50 8 L92 50 L50 92 L8 50Z" fill="url(#g)"/>
+      </svg>
+      <span class="title">OnyxDragon<span class="tld">.party</span></span>
+      <span id="status" class="status booting">Booting kernel...</span>
+    </div>
+    <div id="terminal"></div>
+  </div>
+
+  <div id="splash">
+    <div class="spinner"></div>
+    <div id="splash-msg">Loading Linux kernel...</div>
+  </div>
+
+</body>
+</html>

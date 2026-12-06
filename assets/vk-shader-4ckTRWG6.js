@@ -1,0 +1,1 @@
+export{T as loadVkShader}from"./index-Di1Hjbku.js";
